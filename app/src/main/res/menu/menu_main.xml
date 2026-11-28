@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_comprovantes"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:title="@string/menu_comprovantes"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menu_mapa"
+        android:icon="@android:drawable/ic_dialog_map"
+        android:title="@string/menu_mapa"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menu_categorias"
+        android:title="@string/menu_categorias"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_historico"
+        android:title="@string/menu_historico"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_cdi"
+        android:title="@string/menu_cdi"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_cep"
+        android:title="@string/menu_cep"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_sair"
+        android:title="@string/menu_sair"
+        app:showAsAction="never" />
+</menu>

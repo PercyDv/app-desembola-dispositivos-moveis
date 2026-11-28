@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">Desembola</string>
+
+    <string name="slogan">Controle suas entradas, saídas e comprovantes</string>
+    <string name="nome_cadastro">Nome (só para cadastro)</string>
+    <string name="email">E-mail</string>
+    <string name="senha">Senha</string>
+    <string name="entrar">Entrar</string>
+    <string name="cadastrar">Cadastrar</string>
+
+    <string name="mes_anterior">Mês anterior</string>
+    <string name="proximo_mes">Próximo mês</string>
+    <string name="receita">Receita</string>
+    <string name="gastos">Gastos</string>
+    <string name="restante">Restante</string>
+    <string name="nova_entrada">+ Entrada</string>
+    <string name="nova_saida">+ Saída</string>
+    <string name="lancamentos_do_mes">Lançamentos do mês</string>
+    <string name="lista_vazia">Nenhum lançamento neste mês.\nToque em \"+ Entrada\" ou \"+ Saída\".</string>
+
+    <string name="menu_comprovantes">Comprovantes</string>
+    <string name="menu_categorias">Gastos por categoria</string>
+    <string name="menu_historico">Histórico</string>
+    <string name="menu_cdi">Simulação CDI</string>
+    <string name="menu_sair">Sair</string>
+
+    <string name="descricao">Descrição</string>
+    <string name="valor">Valor (R$)</string>
+    <string name="tipo">Tipo</string>
+    <string name="categoria">Categoria</string>
+    <string name="data_gasto">Data do gasto</string>
+    <string name="salvar">Salvar</string>
+    <string name="comprovantes">Comprovantes</string>
+    <string name="foto_comprovante">Foto do comprovante</string>
+    <string name="gravar_video">Gravar vídeo</string>
+    <string name="aviso_salvar_antes">Ao anexar, o lançamento é salvo automaticamente.</string>
+    <string name="sem_comprovantes">Nenhum comprovante anexado.</string>
+
+    <string name="filtro_todos">Todos</string>
+    <string name="filtro_entradas">Entradas</string>
+    <string name="filtro_saidas">Saídas</string>
+    <string name="lista_comprovantes_vazia">Nenhum comprovante ainda.\nAbra um lançamento e toque em \"Foto do comprovante\".</string>
+    <string name="miniatura">Miniatura do comprovante</string>
+
+    <string name="aporte_mensal">Aporte mensal (R$)</string>
+    <string name="percentual_cdi">% do CDI (ex.: 100)</string>
+    <string name="numero_meses">Número de meses</string>
+    <string name="cdi_explicacao">Calcula o montante com aportes mensais (sem impostos).</string>
+
+    <string name="status_camera_concedida">Permissão da câmera: CONCEDIDA</string>
+    <string name="status_camera_negada">Permissão da câmera: NÃO CONCEDIDA</string>
+    <string name="permissao_titulo_explicacao">Precisamos da câmera</string>
+    <string name="permissao_msg_explicacao">A câmera é usada apenas para fotografar ou filmar os comprovantes das suas entradas e saídas.</string>
+    <string name="permissao_continuar">Continuar</string>
+    <string name="permissao_agora_nao">Agora não</string>
+    <string name="permissao_titulo_negada">Permissão negada</string>
+    <string name="permissao_msg_negada">Para anexar comprovantes, ative a permissão da câmera nas Configurações do app.</string>
+    <string name="permissao_abrir_configuracoes">Abrir Configurações</string>
+    <string name="permissao_cancelar">Cancelar</string>
+    <string name="permissao_sem_camera">Sem a permissão da câmera não dá para anexar comprovantes</string>
+
+    <!-- CEP (ViaCEP) -->
+    <string name="menu_cep">Consulta de CEP</string>
+    <string name="dica_cep">Digite o CEP (somente números)</string>
+    <string name="buscar_endereco">Buscar endereço</string>
+    <string name="erro_conexao">Falha de conexão. Verifique a internet.</string>
+    <string name="erro_resposta">Resposta inválida do servidor.</string>
+
+    <!-- Mapa de gastos -->
+    <string name="menu_mapa">Mapa de gastos</string>
+    <string name="mapa_resumo">%1$d de %2$d gastos do mês têm local registrado</string>
+
+    <!-- Local do gasto (lançamento) -->
+    <string name="local_titulo">Local do gasto (opcional)</string>
+    <string name="local_explicacao">Informe o CEP ou use sua localização para o gasto aparecer no mapa.</string>
+    <string name="local_buscar_cep">Buscar CEP</string>
+    <string name="local_onde_estou">Usar minha localização</string>
+    <string name="local_logradouro">Rua / avenida</string>
+    <string name="local_numero">Número</string>
+    <string name="local_bairro">Bairro</string>
+    <string name="local_cidade">Cidade</string>
+    <string name="local_uf">UF</string>
+    <string name="local_limpar">Limpar local</string>
+    <string name="local_sem_coordenadas">Sem coordenadas: este gasto não aparecerá no mapa.</string>
+    <string name="local_coordenadas">Coordenadas: %1$s (%2$s)</string>
+    <string name="local_origem_gps">GPS</string>
+    <string name="local_origem_gps_precisao">GPS, precisão de ~%1$d m</string>
+    <string name="local_origem_cep">aproximadas pelo endereço</string>
+    <string name="local_erro_salvar">O gasto foi salvo, mas não foi possível salvar o local.</string>
+    <string name="local_sem_coordenadas_cep">Endereço preenchido, mas não foi possível localizá-lo no mapa.</string>
+    <string name="local_falha_coordenadas">Endereço preenchido, mas a busca da posição no mapa falhou. Verifique a internet.</string>
+
+    <!-- Localização -->
+    <string name="loc_titulo_explicacao">Usar sua localização</string>
+    <string name="loc_msg_explicacao">A localização é usada apenas para registrar onde cada gasto foi feito e mostrá-lo no mapa. Ela é lida uma única vez, quando você toca no botão, e fica somente neste aparelho.</string>
+    <string name="loc_msg_negada">Para usar a localização, ative a permissão nas Configurações do app.</string>
+    <string name="loc_sem_permissao">Sem a permissão de localização não dá para usar a sua posição</string>
+    <string name="loc_indisponivel">Não foi possível obter a posição. Verifique se a localização está ligada e tente de novo.</string>
+    <string name="loc_precisao_ruim">Precisão baixa (~%1$d m). Confira se o endereço está correto.</string>
+    <string name="loc_sem_endereco">Posição obtida, mas não foi possível descobrir o endereço (sem internet?).</string>
+    <string name="loc_osm_desconhece">Posição obtida, mas o endereço deste ponto não foi encontrado.</string>
+    <string name="loc_cep_nao_encontrado">Endereço preenchido, mas o CEP não foi encontrado. Digite-o se souber.</string>
+    <string name="loc_escolha_cep">Esta rua tem mais de um CEP. Escolha o seu:</string>
+    <string name="loc_nenhum">Nenhum</string>
+
+    <!-- Registro automático do local ao salvar -->
+    <string name="local_auto">Registrar minha localização ao salvar (se nada for preenchido abaixo)</string>
+    <string name="auto_local_ok">Local do gasto registrado.</string>
+    <string name="auto_local_falhou">Gasto salvo, mas não foi possível obter o local.</string>
+</resources>

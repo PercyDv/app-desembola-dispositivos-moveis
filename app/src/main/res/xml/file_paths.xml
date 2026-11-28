@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pastas que o FileProvider pode "expor" para outros apps.
+     external-files-path = getExternalFilesDir(...) -->
+<paths>
+    <external-files-path name="comprovantes" path="Pictures/" />
+    <external-files-path name="videos" path="Movies/" />
+</paths>
